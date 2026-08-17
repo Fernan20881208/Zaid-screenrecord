@@ -1,0 +1,10 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+release/*.apk
+release/*.zip
+release/zaid-sf-bridge
+magisk/framework/*
+!magisk/framework/.gitkeep
+magisk/system/bin/zaid-sf-bridge
